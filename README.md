@@ -1,0 +1,1 @@
+# Rails Agent Rules
