@@ -5,8 +5,10 @@ Before writing any plan, assess the size and shape of the change.
 ### Thresholds
 
 - **Small (ship as-is):** <300 lines changed, single subsystem, no DB schema changes
-- **Split candidate:** >400 lines, OR touches 3+ subsystems, OR includes a risky DB migration *(drop column, rename column, NOT NULL without default, change column type)*
+- **Split candidate:** >400 lines, OR touches 3+ subsystems, OR includes a risky DB migration *(drop column, rename column, NOT NULL without default, change column type)* — may remain a single PR if new behavior is wrapped in a Flipper flag
 - **Must split:** any change that cannot deploy without coordinating with another unreleased branch
+
+*(Subsystem = models, controllers, views, services, and external integrations.)*
 
 ### Feature flags
 
@@ -18,7 +20,7 @@ Produce:
 
 1. A numbered list of PRs in deploy order
 2. One sentence per PR explaining why it is independently safe to deploy
-3. Any sequencing dependencies between PRs
+3. List any sequencing dependencies between PRs
 
 ---
 
