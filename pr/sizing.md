@@ -9,6 +9,7 @@ Before writing any plan, assess the size and shape of the change.
 - **Must split:** any change that cannot deploy without coordinating with another unreleased branch
 
 *(Subsystem = models, controllers, views, services, and external integrations.)*
+*(300–400 lines: apply judgment; default to small unless other signals are present.)*
 
 ### Feature flags
 
@@ -20,7 +21,7 @@ Produce:
 
 1. A numbered list of PRs in deploy order
 2. One sentence per PR explaining why it is independently safe to deploy
-3. List any sequencing dependencies between PRs
+3. Any sequencing dependencies between PRs
 
 ---
 
